@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Pierre-Alain.
-- 👀 Into Web development, Zig, Haskell and Linux systems.
+- 👀 Into Web development, Rust, Zig, Haskell and Linux systems.
 - 📫 How to reach me: hello@pac.codes
 
 <!---
